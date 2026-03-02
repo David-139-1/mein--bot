@@ -156,4 +156,5 @@ async def ban(interaction: discord.Interaction, nutzer: discord.Member, grund: s
 async def on_ready():
     print(f'✅ Bot online als {bot.user}')
 
-bot.run(TOKEN)
+import os
+bot.run(os.getenv('DISCORD_TOKEN'))
